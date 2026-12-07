@@ -1,0 +1,21 @@
+
+.image{
+	width: 100%;
+	margin-top: 40px;
+	margin-bottom: 10px;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+
+}
+
+.image img {
+	
+	border-radius: 45%;
+	border: 2px solid #202F60;
+	}
+
+.style1{ 
+	height: 220px;
+	width: 220px;
+	}
